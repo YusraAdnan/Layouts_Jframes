@@ -17,12 +17,12 @@ import javax.swing.JTextField;
  */
 
 //LayoutExample is a class that uses jFrame so that the Layout Example GUI can be reused in many windows
-public class LayoutExample extends javax.swing.JFrame {
+public class FlowLayoutExample extends javax.swing.JFrame {
 
     /**
      * Creates new form MyWindow
      */
-    public LayoutExample() {
+    public FlowLayoutExample() {
         
         //We manually set the UI elements in the constructor of the class  instead of the main
        setTitle("Layout Manager Example");
@@ -46,7 +46,7 @@ public class LayoutExample extends javax.swing.JFrame {
             @Override
             public void actionPerformed(ActionEvent e) {
                 // Open BorderLayout form
-                BorderForm borderForm = new BorderForm();
+                BorderLayoutFormExample borderForm = new BorderLayoutFormExample();
                 borderForm.setVisible(true);
             }
         });
@@ -96,14 +96,26 @@ public class LayoutExample extends javax.swing.JFrame {
                 }
             }
         } catch (ClassNotFoundException ex) {
-            java.util.logging.Logger.getLogger(LayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(FlowLayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (InstantiationException ex) {
-            java.util.logging.Logger.getLogger(LayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(FlowLayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (IllegalAccessException ex) {
-            java.util.logging.Logger.getLogger(LayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(FlowLayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (javax.swing.UnsupportedLookAndFeelException ex) {
-            java.util.logging.Logger.getLogger(LayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(FlowLayoutExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         }
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
         //</editor-fold>
         //</editor-fold>
         //</editor-fold>
@@ -112,7 +124,7 @@ public class LayoutExample extends javax.swing.JFrame {
         /* Create and display the form */
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                new LayoutExample().setVisible(true);
+                new FlowLayoutExample().setVisible(true);
             }
         });
     }

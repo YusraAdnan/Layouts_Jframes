@@ -12,12 +12,12 @@ import javax.swing.JFrame;
  *
  * @author yusra
  */
-public class BorderForm extends javax.swing.JFrame {
+public class BorderLayoutFormExample extends javax.swing.JFrame {
 
     /**
      * Creates new form BorderForm
      */
-    public BorderForm() {
+    public BorderLayoutFormExample() {
        setTitle("BorderLayout Example");
         setSize(400, 250);
 
@@ -75,20 +75,21 @@ public class BorderForm extends javax.swing.JFrame {
                 }
             }
         } catch (ClassNotFoundException ex) {
-            java.util.logging.Logger.getLogger(BorderForm.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(BorderLayoutFormExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (InstantiationException ex) {
-            java.util.logging.Logger.getLogger(BorderForm.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(BorderLayoutFormExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (IllegalAccessException ex) {
-            java.util.logging.Logger.getLogger(BorderForm.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(BorderLayoutFormExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (javax.swing.UnsupportedLookAndFeelException ex) {
-            java.util.logging.Logger.getLogger(BorderForm.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(BorderLayoutFormExample.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         }
+        //</editor-fold>
         //</editor-fold>
 
         /* Create and display the form */
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                new BorderForm().setVisible(true);
+                new BorderLayoutFormExample().setVisible(true);
             }
         });
     }
